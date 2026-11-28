@@ -1,3 +1,12 @@
+---
+title: PPT Master
+type: source
+tags: [powerpoint, 演示文稿]
+sources:
+  - raw/09-archive/ppt-master.md
+last_updated: 2026-11-27
+---
+
 # PPT Master
 
 PPT Master 是一个由 AI Agent 驱动的 PowerPoint 生成项目。给它一个主题、PDF、DOCX、Markdown 或网页，它会整理内容、设计页面并在本地导出可编辑的 `.pptx`。适用于先生成演示稿，再用 PowerPoint 修改文字、形状或版式的场景。[中文 README · 产品定位](https://github.com/hugohe3/ppt-master/blob/63a03673d5c3c928e7f52983a2c8ec65bac30002/README_CN.md#L97-L119)
@@ -16,4 +25,4 @@ PPT Master 是一个由 AI Agent 驱动的 PowerPoint 生成项目。给它一�
 
 ## 来源
 
-[PPT Master 来源记录](../../raw/ppt-master.md)保存了原仓库、访问日期和固定版本。本条目依据上游文档整理，尚未在本项目中实测生成效果。
+[PPT Master 来源记录](../../raw/09-archive/ppt-master.md)保存了原仓库、访问日期和固定版本。本条目依据上游文档整理，尚未在本项目中实测生成效果。
