@@ -7,3 +7,7 @@
 ## 2026-11-27 · 收录 · PPT Master
 
 保存 [GitHub 来源记录](../raw/ppt-master.md)及其固定版本，整理 [PPT Master 摘要](sources/ppt-master.md)，并更新[知识索引](index.md)。
+
+## 2026-11-27 · 收录 · 生日
+
+根据[用户提供的原文](../raw/birthday.md)建立[生日条目](sources/birthday.md)，并更新[知识索引](index.md)。
